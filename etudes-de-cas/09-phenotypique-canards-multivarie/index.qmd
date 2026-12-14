@@ -8,7 +8,7 @@ description: "Identifier les clusters phénotypiques et quantifier l'effet de la
 
 | | |
 |---|---|
-| **Domaine** | génétique animale, morphométrie, analyse multivariée |
+| **Domaine** | agronomie, production animale, morphométrie |
 | **Échantillon** | 733 individus, 23 paramètres quantitatifs et 12 variables qualitatives |
 | **Outils** | R 4.6.0 (`tidyverse`, ACP, ACM, CAH, PERMANOVA) |
 | **Méthodes clés** | CCI, ACP, ACM, CAH, PERMANOVA, Monte-Carlo |

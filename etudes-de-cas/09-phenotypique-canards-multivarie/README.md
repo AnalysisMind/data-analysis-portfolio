@@ -1,6 +1,6 @@
 # Étude de cas 09 — Analyse multivariée du phénotype de canards domestiques
 
-**Domaine** : génétique animale, morphométrie, analyse multivariée  
+**Domaine** : agronomie, production animale, morphométrie  
 **Outils** : R 4.6.0 (`tidyverse`, ACP, ACM, CAH, PERMANOVA)
 
 ## Question posée

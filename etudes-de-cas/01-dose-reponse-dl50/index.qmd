@@ -8,7 +8,7 @@ description: "Classer les populations testées par sensibilité et orienter les 
 
 | | |
 |---|---|
-| **Domaine** | biostatistique, résistance aux acaricides |
+| **Domaine** | écologie, biodiversité, biostatistique |
 | **Échantillon** | Essais biologiques en concentration croissante (données confidentielles) |
 | **Outils** | R 4.6.0 (`readxl`, `dplyr`, `tidyr`, `openxlsx`, `officer`, `flextable`) |
 | **Méthodes clés** | Régression binomiale, estimation LC50/LC90, comparaison de sensibilité |

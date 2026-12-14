@@ -8,7 +8,7 @@ description: "Comparer les mensurations entre zones et sexes malgré la non-norm
 
 | | |
 |---|---|
-| **Domaine** | morphométrie, statistiques non paramétriques |
+| **Domaine** | agronomie, production animale, morphométrie |
 | **Échantillon** | Plus de 700 individus mesurés |
 | **Outils** | R 4.6.0 (`tidyverse`, `readxl`, `broom`, `officer`, `flextable`) |
 | **Méthodes clés** | Shapiro-Wilk, Kruskal-Wallis, Mann-Whitney, outliers |

@@ -17,7 +17,7 @@ Data analyst spécialisé en **biostatistique**. J'accompagne des projets de rec
 
 <div class="stats">
   <div><strong>16</strong><span>études de cas</span></div>
-  <div><strong>7</strong><span>domaines couverts</span></div>
+  <div><strong>5</strong><span>domaines couverts</span></div>
   <div><strong>Outils</strong><span>R · Quarto</span></div>
 </div>
 
@@ -30,11 +30,6 @@ Data analyst spécialisé en **biostatistique**. J'accompagne des projets de rec
 ::: {.grid}
 
 ::: {.g-col-6}
-### Dose-réponse & résistance
-- [01 — Dose-réponse et concentrations létales (DL50)](etudes-de-cas/01-dose-reponse-dl50/index.qmd)
-:::
-
-::: {.g-col-6}
 ### Épidémiologie & santé
 - [03 — Épidémiologie de la schistosomiase](etudes-de-cas/03-epidemiologie-schistosomiase/index.qmd)
 - [08 — Éco-épidémiologie des tiques](etudes-de-cas/08-eco-epidemiologie-tiques/index.qmd)
@@ -44,6 +39,7 @@ Data analyst spécialisé en **biostatistique**. J'accompagne des projets de rec
 
 ::: {.g-col-6}
 ### Écologie & biodiversité
+- [01 — Dose-réponse et concentrations létales (DL50)](etudes-de-cas/01-dose-reponse-dl50/index.qmd)
 - [04 — Diversité et abondance des tiques](etudes-de-cas/04-diversite-abondance-tiques/index.qmd)
 - [13 — Tiques en parc zoologique](etudes-de-cas/13-tiques-parc-zoologique/index.qmd)
 - [15 — Plantes mellifères et miel](etudes-de-cas/15-plantes-melliferes-miel/index.qmd)
@@ -63,13 +59,9 @@ Data analyst spécialisé en **biostatistique**. J'accompagne des projets de rec
 :::
 
 ::: {.g-col-6}
-### Analyse multivariée & morphométrie
+### Agronomie & production animale
 - [09 — Phénotype des canards](etudes-de-cas/09-phenotypique-canards-multivarie/index.qmd)
 - [10 — Mensurations corporelles](etudes-de-cas/10-mensurations-tests-non-parametriques/index.qmd)
-:::
-
-::: {.g-col-6}
-### Agronomie & production animale
 - [16 — Biomasse et appétence de fourrages](etudes-de-cas/16-biomasse-palatabilite-fourrages/index.qmd)
 :::
 

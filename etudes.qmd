@@ -7,13 +7,11 @@ Chaque étude suit le même plan : **besoin → décision éclairée → donnée
 
 <div class="filter-bar" role="group" aria-label="Filtrer les études par domaine">
   <button class="filter-btn active" data-filter="all">Tous</button>
-  <button class="filter-btn" data-filter="biostatistique">Biostatistique</button>
   <button class="filter-btn" data-filter="epidemiologie">Épidémiologie</button>
   <button class="filter-btn" data-filter="ecologie">Écologie</button>
-  <button class="filter-btn" data-filter="multivarie">Multivarié</button>
+  <button class="filter-btn" data-filter="agronomie">Agronomie</button>
   <button class="filter-btn" data-filter="enquetes">Enquêtes</button>
   <button class="filter-btn" data-filter="ethnobotanique">Ethnobotanique</button>
-  <button class="filter-btn" data-filter="agronomie">Agronomie</button>
 </div>
 
 <table class="study-table">
@@ -21,10 +19,10 @@ Chaque étude suit le même plan : **besoin → décision éclairée → donnée
     <tr><th>#</th><th>Étude</th><th>Domaine</th><th>Méthodes clés</th></tr>
   </thead>
   <tbody>
-    <tr data-cat="biostatistique">
+    <tr data-cat="ecologie">
       <td>01</td>
       <td><a href="etudes-de-cas/01-dose-reponse-dl50/index.qmd">Dose-réponse et concentrations létales (DL50)</a></td>
-      <td>Dose-réponse</td>
+      <td>Écologie</td>
       <td>Régression binomiale, LC50/LC90</td>
     </tr>
     <tr data-cat="ethnobotanique">
@@ -69,16 +67,16 @@ Chaque étude suit le même plan : **besoin → décision éclairée → donnée
       <td>Épidémiologie</td>
       <td>IC 95 %, ACM</td>
     </tr>
-    <tr data-cat="multivarie">
+    <tr data-cat="agronomie">
       <td>09</td>
       <td><a href="etudes-de-cas/09-phenotypique-canards-multivarie/index.qmd">Phénotype des canards — analyse multivariée</a></td>
-      <td>Multivariée</td>
+      <td>Agronomie</td>
       <td>CCI, ACP, ACM, CAH, PERMANOVA</td>
     </tr>
-    <tr data-cat="multivarie">
+    <tr data-cat="agronomie">
       <td>10</td>
       <td><a href="etudes-de-cas/10-mensurations-tests-non-parametriques/index.qmd">Mensurations corporelles</a></td>
-      <td>Multivariée</td>
+      <td>Agronomie</td>
       <td>Shapiro-Wilk, Kruskal-Wallis, Mann-Whitney</td>
     </tr>
     <tr data-cat="epidemiologie">

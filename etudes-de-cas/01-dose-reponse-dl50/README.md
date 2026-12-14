@@ -1,6 +1,6 @@
 # Étude de cas 01 — Dose-réponse et concentrations létales (DL50)
 
-**Domaine** : biostatistique, résistance aux acaricides  
+**Domaine** : écologie, biodiversité, biostatistique  
 **Outils** : R 4.6.0 (`readxl`, `dplyr`, `tidyr`, `openxlsx`, `officer`, `flextable`)
 
 ## Question posée

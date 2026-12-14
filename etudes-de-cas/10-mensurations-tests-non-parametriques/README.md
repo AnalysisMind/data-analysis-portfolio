@@ -1,6 +1,6 @@
 # Étude de cas 10 — Mensurations corporelles
 
-**Domaine** : morphométrie, statistiques non paramétriques  
+**Domaine** : agronomie, production animale, morphométrie  
 **Outils** : R 4.6.0 (`tidyverse`, `readxl`, `broom`, `officer`, `flextable`)
 
 ## Question posée
