@@ -178,8 +178,8 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Statistiques descriptives</td>
-<td>Effectifs, fréquences, IC 95 %, médianes et IQR</td>
-<td><a href="./etudes-de-cas/02-indices-ethnobotaniques/index.html">02</a>, <a href="./etudes-de-cas/03-epidemiologie-schistosomiase/index.html">03</a>, <a href="./etudes-de-cas/04-diversite-abondance-tiques/index.html">04</a>, <a href="./etudes-de-cas/08-eco-epidemiologie-tiques/index.html">08</a>, <a href="./etudes-de-cas/12-plantes-medicinales-menopause/index.html">12</a>, <a href="./etudes-de-cas/15-plantes-melliferes-miel/index.html">15</a></td>
+<td>Effectifs, fréquences, IC 95 %, médianes et IQR, moyenne, CV</td>
+<td><a href="./etudes-de-cas/02-indices-ethnobotaniques/index.html">02</a>, <a href="./etudes-de-cas/03-epidemiologie-schistosomiase/index.html">03</a>, <a href="./etudes-de-cas/04-diversite-abondance-tiques/index.html">04</a>, <a href="./etudes-de-cas/08-eco-epidemiologie-tiques/index.html">08</a>, <a href="./etudes-de-cas/12-plantes-medicinales-menopause/index.html">12</a>, <a href="./etudes-de-cas/15-plantes-melliferes-miel/index.html">15</a>, <a href="./etudes-de-cas/16-biomasse-palatabilite-fourrages/index.html">16</a></td>
 </tr>
 <tr class="even">
 <td>Tests de comparaison</td>
@@ -188,13 +188,13 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="odd">
 <td>Tests non paramétriques</td>
-<td>Kruskal-Wallis, Mann-Whitney, Dwass-Steel-Critchlow-Fligner</td>
-<td><a href="./etudes-de-cas/07-analyse-sensorielle/index.html">07</a>, <a href="./etudes-de-cas/10-mensurations-tests-non-parametriques/index.html">10</a></td>
+<td>Kruskal-Wallis, Mann-Whitney, Dwass-Steel-Critchlow-Fligner, Friedman, post-hoc appariés</td>
+<td><a href="./etudes-de-cas/07-analyse-sensorielle/index.html">07</a>, <a href="./etudes-de-cas/10-mensurations-tests-non-parametriques/index.html">10</a>, <a href="./etudes-de-cas/16-biomasse-palatabilite-fourrages/index.html">16</a></td>
 </tr>
 <tr class="even">
-<td>Régression</td>
-<td>Logistique/binomiale, linéaire multiple, GLM, courbes de prédiction</td>
-<td><a href="./etudes-de-cas/01-dose-reponse-dl50/index.html">01</a>, <a href="./etudes-de-cas/05-digitalisation-satisfaction-bancaire/index.html">05</a>, <a href="./etudes-de-cas/06-financement-organisations-femmes/index.html">06</a>, <a href="./etudes-de-cas/11-densite-larvaire-glm/index.html">11</a>, <a href="./etudes-de-cas/14-serologie-elisa/index.html">14</a>, <a href="./etudes-de-cas/15-plantes-melliferes-miel/index.html">15</a></td>
+<td>Régression / modèles mixtes</td>
+<td>Logistique/binomiale, linéaire multiple, GLM, modèles mixtes, courbes de prédiction</td>
+<td><a href="./etudes-de-cas/01-dose-reponse-dl50/index.html">01</a>, <a href="./etudes-de-cas/05-digitalisation-satisfaction-bancaire/index.html">05</a>, <a href="./etudes-de-cas/06-financement-organisations-femmes/index.html">06</a>, <a href="./etudes-de-cas/11-densite-larvaire-glm/index.html">11</a>, <a href="./etudes-de-cas/14-serologie-elisa/index.html">14</a>, <a href="./etudes-de-cas/15-plantes-melliferes-miel/index.html">15</a>, <a href="./etudes-de-cas/16-biomasse-palatabilite-fourrages/index.html">16</a></td>
 </tr>
 <tr class="odd">
 <td>Dose-réponse</td>
@@ -231,12 +231,12 @@ ul.task-list li input[type="checkbox"] {
 <section id="outils" class="level2">
 <h2 class="anchored" data-anchor-id="outils">Outils</h2>
 <p><strong>R — manipulation et restitution</strong> : <code>tidyverse</code>, <code>dplyr</code>, <code>tidyr</code>, <code>readxl</code>, <code>openxlsx</code>, <code>officer</code>, <code>flextable</code>, <code>ggplot2</code></p>
-<p><strong>R — statistiques et modélisation</strong> : <code>epiR</code>, <code>FactoMineR</code>, <code>factoextra</code>, <code>FactoShiny</code>, <code>car</code>, <code>PMCMRplus</code>, <code>lme4</code>, <code>nnet</code>, <code>MASS</code>, <code>survival</code>, <code>tidymodels</code>, <code>broom</code></p>
+<p><strong>R — statistiques et modélisation</strong> : <code>epiR</code>, <code>FactoMineR</code>, <code>factoextra</code>, <code>FactoShiny</code>, <code>car</code>, <code>PMCMRplus</code>, <code>lme4</code>, <code>lmerTest</code>, <code>emmeans</code>, <code>nnet</code>, <code>MASS</code>, <code>survival</code>, <code>tidymodels</code>, <code>broom</code></p>
 <p><strong>Autres outils</strong> : <strong>STATISTICA</strong> · <strong>Excel</strong> · <strong>SPSS</strong> · <strong>KoboToolbox</strong> · <strong>Quarto</strong></p>
 </section>
 <section id="domaines-couverts" class="level2">
 <h2 class="anchored" data-anchor-id="domaines-couverts">Domaines couverts</h2>
-<p>Biostatistique · Épidémiologie · Santé publique · Écologie et biodiversité · Entomologie vétérinaire · Ethnobotanique · Génétique animale · Enquêtes de satisfaction · Analyse sensorielle</p>
+<p>Biostatistique · Épidémiologie · Santé publique · Écologie et biodiversité · Entomologie vétérinaire · Ethnobotanique · Génétique animale · Agronomie et nutrition animale · Enquêtes de satisfaction · Analyse sensorielle</p>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
