@@ -6,13 +6,13 @@
 | | |
 |---|---|
 | **Domaine** | agronomie, nutrition animale, biostatistique |
-| **Échantillon** | 4 espèces de plantes fourragères de couverture + 5 variétés d'une légumineuse fourragère ; 3 quadrats par variété ; 3 essais cafétéria de 10 min chez des ovins |
+| **Échantillon** | 4 espèces de plantes fourragères de couverture + 5 variétés d'une légumineuse fourragère ; 3 quadrats par variété ; 3 essais cafétéria chez des ovins |
 | **Outils** | R (tidyverse, lme4, lmerTest, emmeans) |
 | **Méthodes clés** | Descriptif (moyenne, écart-type, CV, MS), modèles mixtes, test de Friedman, post-hoc appariés |
 
 ## Données
 
-Biomasse fraîche/sèche (PCF) et sèche (légumineuse fourragère), plus trois essais de palatabilité en cafétéria simultanée (10 minutes) avec mesures répétées. Données confidentielles non publiées.
+Biomasse fraîche/sèche (PCF) et sèche (légumineuse fourragère), plus trois essais de palatabilité en cafétéria simultanée avec mesures répétées. Données confidentielles non publiées.
 
 ## Démarche statistique
 

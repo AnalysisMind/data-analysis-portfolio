@@ -9,7 +9,7 @@ description: "Comparer le rendement fourrager et la palatabilité pour orienter 
 | | |
 |---|---|
 | **Domaine** | agronomie, nutrition animale, biostatistique |
-| **Échantillon** | 4 espèces de plantes fourragères de couverture + 5 variétés d'une légumineuse fourragère ; 3 quadrats par variété ; 3 essais cafétéria de 10 min chez des ovins (jusqu'à 9 animaux, mesures répétées) |
+| **Échantillon** | 4 espèces de plantes fourragères de couverture + 5 variétés d'une légumineuse fourragère ; 3 quadrats par variété ; 3 essais cafétéria chez des ovins (jusqu'à 9 animaux, mesures répétées) |
 | **Outils** | R (tidyverse, lme4, lmerTest, emmeans) |
 | **Méthodes clés** | Descriptif (moyenne, écart-type, CV, MS), modèles mixtes, test de Friedman, post-hoc appariés |
 
@@ -24,7 +24,7 @@ description: "Comparer le rendement fourrager et la palatabilité pour orienter 
 
 ## Données
 
-Biomasse mesurée sur 3 quadrats par variété (poids frais et teneur en matière sèche pour les fourrages de couverture ; biomasse sèche pour la légumineuse fourragère). Trois essais de palatabilité en cafétéria simultanée (10 minutes) : fourrages frais, fourrages secs et foin de légumineuse, avec mesures répétées par animal et par jour. Données de terrain confidentielles, non publiées ici.
+Biomasse mesurée sur 3 quadrats par variété (poids frais et teneur en matière sèche pour les fourrages de couverture ; biomasse sèche pour la légumineuse fourragère). Trois essais de palatabilité en cafétéria simultanée : fourrages frais, fourrages secs et foin de légumineuse, avec mesures répétées par animal et par jour. Données de terrain confidentielles, non publiées ici.
 
 ## Démarche statistique
 
