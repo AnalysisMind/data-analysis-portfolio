@@ -1,6 +1,6 @@
 ---
 title: "Études de cas"
-description: "Les 15 études de cas anonymisées du portfolio."
+description: "Les 16 études de cas anonymisées du portfolio."
 ---
 
 Chaque étude suit le même plan : **besoin → décision éclairée → données → démarche statistique → résultats anonymisés → tableau de bord → limites → interprétation**.
@@ -13,6 +13,7 @@ Chaque étude suit le même plan : **besoin → décision éclairée → donnée
   <button class="filter-btn" data-filter="multivarie">Multivarié</button>
   <button class="filter-btn" data-filter="enquetes">Enquêtes</button>
   <button class="filter-btn" data-filter="ethnobotanique">Ethnobotanique</button>
+  <button class="filter-btn" data-filter="agronomie">Agronomie</button>
 </div>
 
 <table class="study-table">
@@ -109,6 +110,12 @@ Chaque étude suit le même plan : **besoin → décision éclairée → donnée
       <td><a href="etudes-de-cas/15-plantes-melliferes-miel/index.qmd">Plantes mellifères et miel</a></td>
       <td>Écologie</td>
       <td>Shannon, fréquence de citation, régression</td>
+    </tr>
+    <tr data-cat="agronomie">
+      <td>16</td>
+      <td><a href="etudes-de-cas/16-biomasse-palatabilite-fourrages/index.qmd">Biomasse et appétence de fourrages</a></td>
+      <td>Agronomie</td>
+      <td>Descriptif, modèles mixtes, Friedman</td>
     </tr>
   </tbody>
 </table>

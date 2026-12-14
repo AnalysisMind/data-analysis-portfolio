@@ -1,0 +1,64 @@
+---
+title: "Étude de cas 16 — Biomasse et appétence de fourrages"
+description: "Comparer le rendement fourrager et la palatabilité pour orienter le choix d'espèces destinées à l'alimentation animale."
+---
+
+> **Besoin** : Quelles espèces fourragères produisent le plus de biomasse, et lesquelles sont les plus consommées par les animaux lors d'un test d'appétence ?  
+> **Décision éclairée** : Orienter le choix des espèces fourragères à promouvoir selon le double critère rendement / appétence.
+
+| | |
+|---|---|
+| **Domaine** | agronomie, nutrition animale, biostatistique |
+| **Échantillon** | 4 espèces de plantes fourragères de couverture + 5 variétés d'une légumineuse fourragère ; 3 quadrats par variété ; 3 essais cafétéria de 10 min chez des ovins (jusqu'à 9 animaux, mesures répétées) |
+| **Outils** | R (tidyverse, lme4, lmerTest, emmeans) |
+| **Méthodes clés** | Descriptif (moyenne, écart-type, CV, MS), modèles mixtes, test de Friedman, post-hoc appariés |
+
+::: {.brief}
+**En bref**
+
+- **Question** : Quelles espèces fourragères produisent le plus de biomasse, et lesquelles sont les plus consommées par les animaux lors d'un test d'appétence ?
+- **Méthodes** : Descriptif (moyenne, écart-type, CV, MS), modèles mixtes, test de Friedman, post-hoc appariés
+- **Livrable** : Rapport détaillé anonymisé et tableau de bord
+- **Résultat clé** : L'espèce la plus productive en biomasse fraîche n'est pas la plus appétée ; une autre espèce se distingue par l'indice de palatabilité le plus élevé dans les deux essais sur fourrages de couverture.
+:::
+
+## Données
+
+Biomasse mesurée sur 3 quadrats par variété (poids frais et teneur en matière sèche pour les fourrages de couverture ; biomasse sèche pour la légumineuse fourragère). Trois essais de palatabilité en cafétéria simultanée (10 minutes) : fourrages frais, fourrages secs et foin de légumineuse, avec mesures répétées par animal et par jour. Données de terrain confidentielles, non publiées ici.
+
+## Démarche statistique
+
+1. Calcul des biomasses fraîche et sèche (t/ha) par quadrat, puis statistiques descriptives par variété : moyenne, écart-type, coefficient de variation, teneur en matière sèche.
+2. Analyse descriptive uniquement pour la biomasse : les 3 quadrats sont des sous-échantillons d'une même parcelle (pseudo-réplication), donc aucun test inférentiel sur l'effet variété.
+3. Calcul de l'indice de palatabilité (quantité consommée / quantité offerte) et du rang de préférence par animal et par jour.
+4. Comparaison des variétés par test de Friedman et post-hoc appariés ; modélisation mixte (effets fixes variété, jour, sexe ; effet aléatoire animal/bloc) avec approximation de Kenward-Roger.
+5. Vérification des effets jour/sexe et traitement prudent des données manquantes (absences/décès non imputés).
+
+## Résultats
+
+- **Biomasse (fourrages de couverture)** : en frais, les moyennes s'échelonnent d'environ 6,4 à 12,5 t/ha ; en sec, l'écart se resserre (≈ 2,4 à 4,4 t/ha) en raison de différences marquées de teneur en matière sèche (≈ 20 % à 41 %).
+- **Biomasse (légumineuse fourragère, sec)** : trois variétés se détachent (≈ 2,6 à 3,2 t/ha), tandis que deux restent nettement plus faibles (≈ 0,6 à 1,2 t/ha).
+- **Palatabilité fourrages frais** : une espèce domine nettement (indice ≈ 11,9 %, rang moyen le plus faible), devant deux espèces intermédiaires (≈ 8–9 %) et une espèce peu appétée (≈ 3,5 %) ; effet variété significatif.
+- **Palatabilité fourrages secs** : la même espèce reste la plus appétée (≈ 8,6 %) ; deux espèces chutent sous 2,5 % ; effet variété significatif.
+- **Palatabilité foin de légumineuse** : quatre variétés présentent des indices proches (≈ 5,2–5,8 %, sans différence significative entre elles) ; une variété est significativement moins appétée (≈ 2,3 %).
+- **Effets de structure** : effet du jour significatif dans les trois essais (baisse de consommation en fin de période pour les fourrages frais) ; effet du sexe non significatif, mais exploratoire (faibles effectifs).
+
+*Les tableaux détaillés, figures d'origine et données brutes ne sont pas publiés ici.*
+
+![Biomasse et palatabilité des fourrages — synthèse](../../figures/dash-16-biomasse-palatabilite.png)
+
+## Limites
+
+- Biomasse évaluée sur une seule parcelle par variété (3 quadrats = sous-échantillons) : aucune inférence statistique sur l'effet variété pour l'OS biomasse.
+- Essais de palatabilité : faible effectif animal, quelques absences/décès non imputés, effet sexe non concluant.
+- Les espèces/variétés sont anonymisées et les valeurs présentées sont des restitutions visuelles.
+
+## Interprétation
+
+L'analyse croise **performance agronomique** (biomasse) et **comportement alimentaire** (appétence). Un fourrage productif n'est pas forcément le plus consommé : le choix opérationnel doit donc combiner rendement, teneur en matière sèche et palatabilité. La prudence sur l'inférence (pseudo-réplication biomasse, effectif animal limité) est explicitée pour éviter toute sur-interprétation.
+
+<div class="study-nav">
+  <span>← <a href="../15-plantes-melliferes-miel/index.qmd">Étude précédente</a></span>
+  <a href="../../etudes.qmd">Retour à la liste</a>
+  <span><span class="muted">Dernière étude →</span></span>
+</div>

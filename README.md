@@ -28,6 +28,7 @@ Ce dépôt présente des **études de cas rédigées** : la question posée, la 
 | 13 | [Tiques en parc zoologique](etudes-de-cas/13-tiques-parc-zoologique/README.md) | Shannon, Piélou, Sørensen, Bray-Curtis, rarefaction |
 | 14 | [Sérologie ELISA](etudes-de-cas/14-serologie-elisa/README.md) | `prop.test`, Fisher, odds ratios, IC 95 % |
 | 15 | [Plantes mellifères et miel](etudes-de-cas/15-plantes-melliferes-miel/README.md) | Shannon, fréquence de citation, régression linéaire |
+| 16 | [Biomasse et appétence de fourrages](etudes-de-cas/16-biomasse-palatabilite-fourrages/README.md) | Descriptif, modèles mixtes, Friedman, post-hoc appariés |
 
 ## Contact
 

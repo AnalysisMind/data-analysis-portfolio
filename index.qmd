@@ -10,14 +10,14 @@ description: "Portfolio d'études de cas en biostatistique, épidémiologie, éc
 
 Data analyst spécialisé en **biostatistique**. J'accompagne des projets de recherche et des études de terrain : question posée, démarche statistique, résultats et interprétation.
 
-15 études de cas rédigées, anonymisées, sans donnée client ni rapport original publié.
+16 études de cas rédigées, anonymisées, sans donnée client ni rapport original publié.
 
-[Voir les 15 études](etudes.qmd){.btn .btn-light .btn-lg} [Me contacter](a-propos.qmd#contact){.btn .btn-outline-light .btn-lg}
+[Voir les 16 études](etudes.qmd){.btn .btn-light .btn-lg} [Me contacter](a-propos.qmd#contact){.btn .btn-outline-light .btn-lg}
 :::
 
 <div class="stats">
-  <div><strong>15</strong><span>études de cas</span></div>
-  <div><strong>6</strong><span>domaines couverts</span></div>
+  <div><strong>16</strong><span>études de cas</span></div>
+  <div><strong>7</strong><span>domaines couverts</span></div>
   <div><strong>Outils</strong><span>R · Quarto</span></div>
 </div>
 
@@ -68,9 +68,14 @@ Data analyst spécialisé en **biostatistique**. J'accompagne des projets de rec
 - [10 — Mensurations corporelles](etudes-de-cas/10-mensurations-tests-non-parametriques/index.qmd)
 :::
 
+::: {.g-col-6}
+### Agronomie & production animale
+- [16 — Biomasse et appétence de fourrages](etudes-de-cas/16-biomasse-palatabilite-fourrages/index.qmd)
 :::
 
-[Voir les 15 études de cas →](etudes.qmd){.btn .btn-primary}
+:::
+
+[Voir les 16 études de cas →](etudes.qmd){.btn .btn-primary}
 
 ## Trois études à découvrir
 
